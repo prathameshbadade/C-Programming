@@ -6,17 +6,17 @@ A topic-wise collection of C programming practice programs and demonstrations fr
 
 | Folder | Coverage | Current status |
 |---|---|---|
-| `01-Basic-Programs` | Basic C programs and fundamentals | Programs included |
-| `02-Operators` | Arithmetic, relational, logical and other operator demonstrations | Programs included |
-| `03-Control-Statements` | Conditional statements and control-flow practice | Programs included |
-| `04-Functions` | Function declarations, definitions and calls | Programs included |
-| `05-Arrays` | Array declaration, initialization, access and traversal | Programs included |
-| `06-Strings` | Character arrays and string operations | Programs included |
-| `07-Pointers` | Pointers, pointer arithmetic and pointer-based operations | Programs included |
-| `08-Structures` | Structure demonstrations | Programs included |
-| `09-Unions` | Union demonstrations | Programs included |
-| `10-Dynamic-Memory-Allocation` | Dynamic allocation and memory management | Programs included |
-| `11-File-Handling` | File creation, reading, writing and related operations | Programs included |
+| `01-Basic-Programs` | Basic C programs and fundamentals | Uploaded |
+| `02-Operators` | Arithmetic, relational, logical and other operator demonstrations | Not uploaded yet |
+| `03-Control-Statements` | Conditional statements and control-flow practice | Not uploaded yet |
+| `04-Functions` | Function declarations, definitions and calls | Not uploaded yet |
+| `05-Arrays` | Array declaration, initialization, access and traversal | Not uploaded yet |
+| `06-Strings` | Character arrays and string operations | Not uploaded yet |
+| `07-Pointers` | Pointers, pointer arithmetic and pointer-based operations | Not uploaded yet |
+| `08-Structures` | Structure demonstrations | Not uploaded yet |
+| `09-Unions` | Union demonstrations | Not uploaded yet |
+| `10-Dynamic-Memory-Allocation` | Dynamic allocation and memory management | Not uploaded yet |
+| `11-File-Handling` | File creation, reading, writing and related operations | Not uploaded yet |
 | `12-Preprocessor` | Preprocessor concepts | Intentionally empty; programs will be added later |
 | `13-Bitwise-Operations` | Dedicated bitwise operation examples | Intentionally empty; programs will be added later |
 
@@ -24,7 +24,7 @@ The folder layout follows the recommended C Programming Repository structure in 
 
 ## Source Files
 
-This repository currently contains **173 C source files** across the folders above. Source files are named descriptively according to the concept or operation they demonstrate. C++ source files are excluded and should be maintained in the separate `CPP-Programming` repository.
+The repository currently contains **9 C source files** in `01-Basic-Programs`. Additional topic folders and source files will be added progressively. Source files are named descriptively according to the concept or operation they demonstrate. C++ source files are excluded and should be maintained in the separate `CPP-Programming` repository.
 
 ## Source Code Documentation
 
