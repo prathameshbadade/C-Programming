@@ -1,56 +1,65 @@
-# C Programming
+# C-Programming
 
-A structured collection of C programming fundamentals, advanced concepts, examples, and practice programs.
-
-## Topics Covered
-
-| No. | Topic |
-|---:|---|
-| 01 | Basic Programs |
-| 02 | Operators |
-| 03 | Control Statements |
-| 04 | Functions |
-| 05 | Arrays |
-| 06 | Strings |
-| 07 | Pointers |
-| 08 | Structures |
-| 09 | Unions |
-| 10 | Dynamic Memory Allocation |
-| 11 | File Handling |
-| 12 | Preprocessor |
-| 13 | Bitwise Operations |
+A topic-wise collection of C programming practice programs and demonstrations from Marvellous Infosystems learning activities.
 
 ## Repository Structure
 
-Each topic has a separate folder. Add relevant C source files with meaningful names, such as `CheckPrime.c` or `ReverseString.c`.
+| Folder | Coverage | Current status |
+|---|---|---|
+| `01-Basic-Programs` | Basic C programs and fundamentals | Programs included |
+| `02-Operators` | Arithmetic, relational, logical and other operator demonstrations | Programs included |
+| `03-Control-Statements` | Conditional statements and control-flow practice | Programs included |
+| `04-Functions` | Function declarations, definitions and calls | Programs included |
+| `05-Arrays` | Array declaration, initialization, access and traversal | Programs included |
+| `06-Strings` | Character arrays and string operations | Programs included |
+| `07-Pointers` | Pointers, pointer arithmetic and pointer-based operations | Programs included |
+| `08-Structures` | Structure demonstrations | Programs included |
+| `09-Unions` | Union demonstrations | Programs included |
+| `10-Dynamic-Memory-Allocation` | Dynamic allocation and memory management | Programs included |
+| `11-File-Handling` | File creation, reading, writing and related operations | Programs included |
+| `12-Preprocessor` | Preprocessor concepts | Intentionally empty; programs will be added later |
+| `13-Bitwise-Operations` | Dedicated bitwise operation examples | Intentionally empty; programs will be added later |
 
-## Goals
+The folder layout follows the recommended C Programming Repository structure in the Marvellous Infosystems *Professional GitHub Portfolio Development* guidelines. The two empty folders are intentionally retained for future relevant programs.
 
-- Strengthen C programming fundamentals.
-- Improve logical thinking and problem-solving.
-- Understand pointers and memory management.
-- Practice modular, readable C programs.
+## Source Files
 
-## How to Compile and Run
+This repository currently contains **173 C source files** across the folders above. Source files are named descriptively according to the concept or operation they demonstrate. C++ source files are excluded and should be maintained in the separate `CPP-Programming` repository.
 
-Using GCC:
+## Source Code Documentation
+
+Each C source file includes a concise documentation header with:
+
+- Function Name
+- Input
+- Output
+- Description
+- Date
+- Author
+
+Documentation date: `30/12/2026`
+Author: `Prathamesh Balasaheb Badade`
+
+## Compile and Run
+
+Compile each source file separately because many files contain their own `main()` function.
+
+Using GCC on Linux/macOS:
 
 ```bash
-gcc filename.c -o program
+gcc path/to/program.c -o program
 ./program
 ```
 
-On Windows:
+Using GCC/MinGW on Windows:
 
 ```bash
-gcc filename.c -o program.exe
+gcc path\to\program.c -o program.exe
 program.exe
 ```
 
-## Language
+Some file-handling examples use POSIX system calls and require a POSIX-compatible environment such as Linux.
 
-C
+## Learning Note
 
-## Author
-
-Prathamesh Badade
+These are practice and demonstration programs. Review the input requirements and platform dependencies before running each program. The repository preserves the supplied learning code; not every demonstration is intended to be a production-ready application.
