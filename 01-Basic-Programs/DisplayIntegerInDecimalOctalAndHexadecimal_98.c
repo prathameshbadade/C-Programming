@@ -3,7 +3,7 @@
 //  Function Name : main
 //  Input         : No user input; values are initialized in the program.
 //  Output        : Displays the result using output functions.
-//  Description   : Demonstrates the C programming concept implemented in the program.
+//  Description   : Displays an integer in decimal, octal, uppercase hexadecimal and lowercase hexadecimal formats.
 //  Date          : 30/12/2026
 //  Author        : Prathamesh Balasaheb Badade
 //
