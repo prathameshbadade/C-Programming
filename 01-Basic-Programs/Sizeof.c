@@ -3,7 +3,7 @@
 //  Function Name : main
 //  Input         : No user input; values are initialized in the program.
 //  Output        : Displays the result using output functions.
-//  Description   : Demonstrates the C programming concept implemented in the program.
+//  Description   : Demonstrates the sizeof operator with fundamental data types.
 //  Date          : 30/12/2026
 //  Author        : Prathamesh Balasaheb Badade
 //
