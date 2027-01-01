@@ -3,7 +3,7 @@
 //  Function Name : main
 //  Input         : No user input; values are initialized in the program.
 //  Output        : Displays the result using output functions.
-//  Description   : Demonstrates the operator operation implemented in the program.
+//  Description   : Shifts the bits of an integer three positions to the left using the left shift operator (<<).
 //  Date          : 01/01/2027
 //  Author        : Prathamesh Balasaheb Badade
 //
