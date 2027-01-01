@@ -3,7 +3,7 @@
 //  Function Name : main
 //  Input         : No user input; values are initialized in the program.
 //  Output        : Displays the result using output functions.
-//  Description   : Demonstrates bitwise operations on integer values.
+//  Description   : Demonstrates the bitwise NOT operation on an unsigned integer and displays the result using the unsigned format specifier.
 //  Date          : 01/01/2027
 //  Author        : Prathamesh Balasaheb Badade
 //
