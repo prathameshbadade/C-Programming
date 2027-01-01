@@ -3,7 +3,7 @@
 //  Function Name : main
 //  Input         : No user input; values are initialized in the program.
 //  Output        : Displays the result using output functions.
-//  Description   : Demonstrates bitwise operations on integer values.
+//  Description   : Applies the bitwise NOT operator (~) to an integer and displays its complemented integer result.
 //  Date          : 01/01/2027
 //  Author        : Prathamesh Balasaheb Badade
 //
