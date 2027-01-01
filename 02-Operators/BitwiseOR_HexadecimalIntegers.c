@@ -3,7 +3,7 @@
 //  Function Name : main
 //  Input         : No user input; values are initialized in the program.
 //  Output        : Displays the result using output functions.
-//  Description   : Demonstrates bitwise operations on integer values.
+//  Description   : Applies the bitwise OR operator (|) to two hexadecimal integer values and displays the result in decimal format.
 //  Date          : 01/01/2027
 //  Author        : Prathamesh Balasaheb Badade
 //
