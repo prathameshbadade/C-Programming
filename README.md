@@ -7,7 +7,7 @@ A topic-wise collection of C programming practice programs and demonstrations fr
 | Folder | Coverage | Current status |
 |---|---|---|
 | `01-Basic-Programs` | Basic C programs and fundamentals | Uploaded |
-| `02-Operators` | Arithmetic, relational, logical and other operator demonstrations | Not uploaded yet |
+| `02-Operators` | Bitwise AND, OR, XOR, NOT, and left/right shift operator demonstrations | Uploaded |
 | `03-Control-Statements` | Conditional statements and control-flow practice | Not uploaded yet |
 | `04-Functions` | Function declarations, definitions and calls | Not uploaded yet |
 | `05-Arrays` | Array declaration, initialization, access and traversal | Not uploaded yet |
@@ -24,7 +24,7 @@ The folder layout follows the recommended C Programming Repository structure in 
 
 ## Source Files
 
-The repository currently contains **9 C source files** in `01-Basic-Programs`. Additional topic folders and source files will be added progressively. Source files are named descriptively according to the concept or operation they demonstrate. C++ source files are excluded and should be maintained in the separate `CPP-Programming` repository.
+The repository currently contains **18 C source files**: 9 in `01-Basic-Programs` and 9 in `02-Operators`. Additional topic folders and source files will be added progressively. Source files are named descriptively according to the concept or operation they demonstrate. C++ source files are excluded and should be maintained in the separate `CPP-Programming` repository.
 
 ## Source Code Documentation
 
@@ -37,7 +37,7 @@ Each C source file includes a concise documentation header with:
 - Date
 - Author
 
-Documentation date: `30/12/2026`
+Documentation dates reflect when each topic folder was prepared: `01-Basic-Programs` — `30/12/2026`; `02-Operators` — `01/01/2027`.
 Author: `Prathamesh Balasaheb Badade`
 
 ## Compile and Run
